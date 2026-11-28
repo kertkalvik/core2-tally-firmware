@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "url": "https://tally.viipepiibel.ee/bin/core2-tally-1.0.0.bin",
+  "version": "1.0.1-beta.1",
+  "url": "https://tally.viipepiibel.ee/bin/core2-tally-1.0.1-beta.1.bin",
   "size": 2217264,
-  "sha256": "31422c65add2c7ac1bbaaedae14f66592ca500d03a42318cf10a26ed510015fd",
-  "sig": "MEQCIFkzkgWIiAX2yHTbec6dbTHXNjQigCRxQNcEBw0iSPeBAiBFE6f4d48kiDxv4KbjBwiqRO1l1zd6CHzj5z9VdH0rPQ==",
-  "notes": "First release",
+  "sha256": "80a5fb7a63865e406d1a1b7db22ad1b873e0d45f9a1e496ea78c1c36b7c3ea23",
+  "sig": "MEYCIQDpPV/8IUY2Ww/IPtCIlKErQCww211I3m+AxqVajzOwsAIhANCmf3tDDXhfO7EOZwgGTdEW3+LDc0xzwjlg5QIxaJQ4",
+  "notes": "Beta test: Deaf Bible logo, MOBILE naming",
   "date": "2026-11-28"
 }

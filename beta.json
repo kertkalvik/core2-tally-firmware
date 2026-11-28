@@ -1,9 +1,9 @@
 {
   "version": "1.0.1-beta.1",
   "url": "https://tally.viipepiibel.ee/bin/core2-tally-1.0.1-beta.1.bin",
-  "size": 2217488,
-  "sha256": "e11229bc167f1d66a6f61609b924077f3eeeff714eb2fc2b0e338e03c2dd85bf",
-  "sig": "MEUCIFQ65ambH2lMfJVGGZMhwOGMn7gzH1/GMYrtL+sWGuz1AiEA/yk8VeepHFTwxPSKSZBzB2QXMseODFr7/IdhFD9d8SE=",
-  "notes": "Beta test: one line per WiFi name, joins the strongest",
+  "size": 2217792,
+  "sha256": "11448a53519dd2d015cbb6444c0f0f51d6250824c3b983898c0e800f2ed6200e",
+  "sig": "MEYCIQCD7eDhs+NCwG0tqglgmG4ieUz8mtFp7Og8OUqVQio5vQIhAL+T+G/pIMC3e/0Dkox8U+kJU4uQxTnWMbFoGJlBVMWL",
+  "notes": "Beta test: clearer MOBILE tile, WiFi list fix",
   "date": "2026-11-28"
 }

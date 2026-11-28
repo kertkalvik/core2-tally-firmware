@@ -1,9 +1,9 @@
 {
   "version": "1.0.1-beta.1",
   "url": "https://tally.viipepiibel.ee/bin/core2-tally-1.0.1-beta.1.bin",
-  "size": 2217264,
-  "sha256": "80a5fb7a63865e406d1a1b7db22ad1b873e0d45f9a1e496ea78c1c36b7c3ea23",
-  "sig": "MEYCIQDpPV/8IUY2Ww/IPtCIlKErQCww211I3m+AxqVajzOwsAIhANCmf3tDDXhfO7EOZwgGTdEW3+LDc0xzwjlg5QIxaJQ4",
-  "notes": "Beta test: Deaf Bible logo, MOBILE naming",
+  "size": 2217488,
+  "sha256": "e11229bc167f1d66a6f61609b924077f3eeeff714eb2fc2b0e338e03c2dd85bf",
+  "sig": "MEUCIFQ65ambH2lMfJVGGZMhwOGMn7gzH1/GMYrtL+sWGuz1AiEA/yk8VeepHFTwxPSKSZBzB2QXMseODFr7/IdhFD9d8SE=",
+  "notes": "Beta test: one line per WiFi name, joins the strongest",
   "date": "2026-11-28"
 }

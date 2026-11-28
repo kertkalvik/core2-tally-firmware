@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1-beta.1",
-  "url": "https://tally.viipepiibel.ee/bin/core2-tally-1.0.1-beta.1.bin",
+  "version": "1.0.1-beta.2",
+  "url": "https://tally.viipepiibel.ee/bin/core2-tally-1.0.1-beta.2.bin",
   "size": 2217792,
-  "sha256": "11448a53519dd2d015cbb6444c0f0f51d6250824c3b983898c0e800f2ed6200e",
-  "sig": "MEYCIQCD7eDhs+NCwG0tqglgmG4ieUz8mtFp7Og8OUqVQio5vQIhAL+T+G/pIMC3e/0Dkox8U+kJU4uQxTnWMbFoGJlBVMWL",
-  "notes": "Beta test: clearer MOBILE tile, WiFi list fix",
+  "sha256": "6aff57a74dff79bbc08a14d69ec79041d3fc34a5507f8a2d16c39dc50dca03c7",
+  "sig": "MEQCICsvXeHoxB67CAwC9A7PSbVA3o7IAZo6J3ufUKH5C8G6AiA4UkGFJjac5M/RN0sXWwC0Tg0Q7cdfLqhTeRF1O8tjzA==",
+  "notes": "Beta: MOBILE tile shows Blackmagic app / WiFi",
   "date": "2026-11-28"
 }

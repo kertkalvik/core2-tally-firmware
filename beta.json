@@ -2,8 +2,8 @@
   "version": "1.0.0",
   "url": "https://tally.viipepiibel.ee/bin/core2-tally-1.0.0.bin",
   "size": 2217264,
-  "sha256": "6266b4ddb3ff4665da68d913d3c542435382ce03d29ea5bd1e1b5d6410251cbc",
-  "sig": "MEUCIQDzPymXahUOzwJiMeIurwyK1irUfLClP9taSeMw78F4lgIgUikacT8z1E58vD+aCFnm9bmZzVoFOMzZDIoz3NlmC3w=",
+  "sha256": "31422c65add2c7ac1bbaaedae14f66592ca500d03a42318cf10a26ed510015fd",
+  "sig": "MEQCIFkzkgWIiAX2yHTbec6dbTHXNjQigCRxQNcEBw0iSPeBAiBFE6f4d48kiDxv4KbjBwiqRO1l1zd6CHzj5z9VdH0rPQ==",
   "notes": "First release",
   "date": "2026-11-28"
 }

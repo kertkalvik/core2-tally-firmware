@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Core2 Tally firmware</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; line-height: 1.5; }
+  code { font-size: 0.95em; }
+  .card { border: 1px solid #8884; border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
+  .muted { opacity: 0.7; }
+</style>
+</head>
+<body>
+<h1>Core2 Tally firmware</h1>
+<p class="muted">Update server for the Core2 Tally REC light. The Core2 checks this site by itself:
+SETTINGS &rarr; Firmware update.</p>
+<div class="card"><b>Stable</b>: <span id="stable">&hellip;</span></div>
+<div class="card"><b>Beta</b>: <span id="beta">&hellip;</span></div>
+<script>
+for (const ch of ['stable', 'beta']) {
+  fetch(ch + '.json', { cache: 'no-store' })
+    .then(r => r.json())
+    .then(m => {
+      const el = document.getElementById(ch);
+      el.textContent = '';
+      const a = document.createElement('a');
+      a.href = m.url;
+      a.textContent = m.version;
+      el.append(a, ' (' + (m.date || '') + ') ' + (m.notes || ''));
+    })
+    .catch(() => { document.getElementById(ch).textContent = 'none'; });
+}
+</script>
+</body>
+</html>

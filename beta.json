@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1-beta.4",
-  "url": "https://tally.viipepiibel.ee/bin/core2-tally-1.0.1-beta.4.bin",
-  "size": 2228240,
-  "sha256": "bd88ecf91d3a2b84e46d9077165524254e5383633a0ef178596552110ce9777e",
-  "sig": "MEUCICKkWXQgT99w2ucr64vWu/hDqQy1DDSeftJwhl+m/aMyAiEA62BlxVcDjnRPH06lsv9WrXnJqZ/JH14NTdrVsMNegNQ=",
+  "version": "1.0.1-beta.5",
+  "url": "https://tally.viipepiibel.ee/bin/core2-tally-1.0.1-beta.5.bin",
+  "size": 2228192,
+  "sha256": "a69d25bf49597ebcd487c0b5e0c9aefdfd47f9d707b80b575b04ddaf5d9f63b8",
+  "sig": "MEYCIQCLMIvvK4zHeV7ZmSCol0tXCPxPTbMOdjb1vgYm/XpyuQIhAM3fAAU43iA9UBrhadLVGnaDVgNxuF7Dk+bcSdLQYb23",
   "notes": "",
   "date": "2026-11-30"
 }
